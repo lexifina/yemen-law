@@ -15,7 +15,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 
 | Act | Title | Versions | Span |
 | --- | --- | ---: | --- |
-| `constitution` | دستور الجمهورية اليمنية | 1 | 2001-02-28 to 2001-02-28 |
+| `دستور` | دستور الجمهورية اليمنية | 1 | 2001-02-28 to 2001-02-28 |
 
 The build made 1 commits:
 
