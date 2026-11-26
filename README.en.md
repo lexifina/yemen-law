@@ -11,9 +11,9 @@ The law of Yemen as a git history: one file per article, one commit per version 
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Yemen's national law, which global-law reads at `yemen/national/acts/`.
 
-**What is in it now:** the Constitution of the Republic of Yemen (دستور الجمهورية اليمنية) as amended in 2001, in one version: 162 articles. No statute is here yet. [`REPRODUCE.md`](REPRODUCE.md) lists the act with its version and says how the files were made; [`constitution/README.md`](constitution/README.md) lists its articles.
+**What is in it now:** the Constitution of the Republic of Yemen (دستور الجمهورية اليمنية) as amended in 2001, in one version: 162 articles. No statute is here yet. [`REPRODUCE.md`](REPRODUCE.md) lists the act with its version and says how the files were made; [`دستور/README.md`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) lists its articles.
 
-The Constitution is a folder, one file per article: `constitution/art-001.md` is Article 1 (مادة (1)), and so on to `constitution/art-162.md`.
+The Constitution is a folder, one file per article: `دستور/art-001.md` is Article 1 (مادة (1)), and so on to `دستور/art-162.md`.
 
 The text is in Arabic, the official language, as the Supreme Commission for Elections and Referendum (SCER) printed it. An English translation is not part of this record.
 
@@ -21,10 +21,10 @@ The text is in Arabic, the official language, as the Supreme Commission for Elec
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 1 of the Constitution | `git log -p --word-diff -- constitution/art-001.md` |
-| Which law wrote each line of Article 1? | `git blame constitution/art-001.md` |
-| Every version of the Constitution, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- "constitution/art-*"` |
-| Article 1 as in force on 1 January 2024 | `python tools/on.py 2024-01-01 constitution art-001` |
+| Every change to Article 1 of the Constitution | `git log -p --word-diff -- دستور/art-001.md` |
+| Which law wrote each line of Article 1? | `git blame دستور/art-001.md` |
+| Every version of the Constitution, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- "دستور/art-*"` |
+| Article 1 as in force on 1 January 2024 | `python tools/on.py 2024-01-01 دستور art-001` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add yemen/national/acts
-python3 tools/law.py show 2026-01-01 yemen/national/acts/constitution/art-001.md
+python3 tools/law.py show 2026-01-01 yemen/national/acts/دستور/art-001.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

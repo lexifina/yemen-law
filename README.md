@@ -11,9 +11,9 @@
 
 جزء من [lexifina/global-law](https://github.com/lexifina/global-law)، وهو سجل git واحد لقوانين جميع الدول: هذا هو القانون الوطني اليمني، الذي يقرؤه global-law في `yemen/national/acts/`.
 
-**ما يحتويه الآن:** دستور الجمهورية اليمنية بصيغته المعدَّلة في 2001، في نسخة واحدة: 162 مادة. ولا يوجد هنا بعدُ أي قانون. يسرد [`REPRODUCE.md`](REPRODUCE.md) التشريع مع نسخته ويبيّن كيف أُعدّت الملفات؛ ويسرد [`constitution/README.md`](constitution/README.md) مواده.
+**ما يحتويه الآن:** دستور الجمهورية اليمنية بصيغته المعدَّلة في 2001، في نسخة واحدة: 162 مادة. ولا يوجد هنا بعدُ أي قانون. يسرد [`REPRODUCE.md`](REPRODUCE.md) التشريع مع نسخته ويبيّن كيف أُعدّت الملفات؛ ويسرد [`دستور/README.md`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) مواده.
 
-الدستور مجلد، فيه ملف واحد لكل مادة: `constitution/art-001.md` هي المادة 1 (مادة (1))، وهكذا حتى `constitution/art-162.md`.
+الدستور مجلد، فيه ملف واحد لكل مادة: `دستور/art-001.md` هي المادة 1 (مادة (1))، وهكذا حتى `دستور/art-162.md`.
 
 النص باللغة العربية، اللغة الرسمية، كما طبعته اللجنة العليا للانتخابات والاستفتاء. والترجمة الإنجليزية ليست جزءًا من هذا السجل.
 
@@ -21,10 +21,10 @@
 
 | السؤال | الأمر |
 | --- | --- |
-| كل تعديل طرأ على المادة 1 من الدستور | `git log -p --word-diff -- constitution/art-001.md` |
-| أي قانون كتب كل سطر من المادة 1؟ | `git blame constitution/art-001.md` |
-| كل نسخ الدستور، مع يوم نفاذ كل منها | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- "constitution/art-*"` |
-| المادة 1 كما كانت نافذة في 1 يناير 2024 | `python tools/on.py 2024-01-01 constitution art-001` |
+| كل تعديل طرأ على المادة 1 من الدستور | `git log -p --word-diff -- دستور/art-001.md` |
+| أي قانون كتب كل سطر من المادة 1؟ | `git blame دستور/art-001.md` |
+| كل نسخ الدستور، مع يوم نفاذ كل منها | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- "دستور/art-*"` |
+| المادة 1 كما كانت نافذة في 1 يناير 2024 | `python tools/on.py 2024-01-01 دستور art-001` |
 
 **خارج git**، نستضيف هذا السجل أيضًا للعموم مجانًا:
 
@@ -40,7 +40,7 @@
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add yemen/national/acts
-python3 tools/law.py show 2026-01-01 yemen/national/acts/constitution/art-001.md
+python3 tools/law.py show 2026-01-01 yemen/national/acts/دستور/art-001.md
 ```
 
 عند فتح النسخة المستنسخة في Claude Code أو Cursor أو VS Code أو Codex، تشغّل أيضًا خادم MCP محليًا بالأدوات نفسها ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
