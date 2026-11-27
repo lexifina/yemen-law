@@ -11,11 +11,11 @@ The law of Yemen as a git history: one file per article, one commit per version 
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Yemen's national law, which global-law reads at `yemen/national/acts/`.
 
-**What is in it now:** the Constitution of the Republic of Yemen (دستور الجمهورية اليمنية) as amended in 2001, in one version: 162 articles. No statute is here yet. [`REPRODUCE.md`](REPRODUCE.md) lists the act with its version and says how the files were made; [`دستور/README.md`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) lists its articles.
+**What is in it now:** the Constitution (162 articles) and, from the legal library of the Office of the Attorney General, 1,213 laws, 786 republican decrees and decree-laws, 80 regulations and 76 decisions (1977 to 2022), one file per article, among them the Civil Code, the Crimes and Penalties Law and both procedure codes. There is no case law yet. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
 
 The Constitution is a folder, one file per article: `دستور/art-001.md` is Article 1 (مادة (1)), and so on to `دستور/art-162.md`.
 
-The text is in Arabic, the official language, as the Supreme Commission for Elections and Referendum (SCER) printed it. An English translation is not part of this record.
+The texts are in Arabic, the official language: the Constitution as the Supreme Commission for Elections and Referendum (SCER) printed it, the other texts as the Attorney General's library publishes them. An English translation is not part of this record.
 
 ## Questions as git commands
 
