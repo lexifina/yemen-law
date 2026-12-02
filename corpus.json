@@ -1,0 +1,17 @@
+{
+ "corpus": "ye/national/acts",
+ "path": "yemen/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Supreme Commission for Elections and Referendum (scer.org.ye)",
+ "name": "Yemen",
+ "code": "YE",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2001-02-28 to 2001-02-28; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2001-02-28",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Supreme Commission for Elections and Referendum (scer.org.ye).",
+ "in_force_trailer": "In-force"
+}
