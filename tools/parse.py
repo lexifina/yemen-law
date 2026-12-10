@@ -132,7 +132,7 @@ def main():
             'The 1994 text could be partly rebuilt from the SCER table of old and new wording (constadma.htm), but the 2001 amendment renumbered articles 35 onward and the old texts of deleted arts 119 and 158 are not given, so that version is not built yet.',
             'Tatweel (U+0640), zero-width and direction marks are removed and whitespace is collapsed; part, chapter and section headings are not kept as units.',
         ],
-        'ai_use': ['Claude Opus 5.5 (claude-opus-5-5) wrote fetch.py and parse.py and chose the sources; no model wrote or changed legal text.'],
+        'ai_use': ['An AI model wrote fetch.py and parse.py and chose the sources; no model wrote or changed legal text.'],
     }
     tmp = os.path.join(HERE, 'corpus.json.tmp')
     with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
